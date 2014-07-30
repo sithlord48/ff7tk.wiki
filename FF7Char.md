@@ -42,101 +42,38 @@ Private Members:
 ####enum FF7CharId 
 Characters Names To Internal ID Value.
 <table>
-<tr>
-  <td>Name</td>
-  <td>Value</td>
-</tr>
-<tr>
-  <td>Cloud</td>
-  <td>0</td>
-</tr>
-<tr>
-  <td>Barret</td>
-  <td>1</td>
-</tr>
-<tr>
-  <td>Tifa</td>
-  <td>2</td>
-</tr>
-<tr>
-  <td>Aerith</td>
-  <td>3</td>
-</tr>
-<tr>
-  <td>Red</td>
-  <td>4</td>
-</tr>
-<tr>
-  <td>Yuffie</td>
-  <td>5</td>
-</tr>
-<tr>
-  <td>CaitSith</td>
-  <td>6</td>
-</tr>
-<tr>
-  <td>Vincent</td>
-  <td>7</td>
-</tr>
-<tr>
-  <td>Cid</td>
-  <td>8</td>
-</tr>
-<tr>
-  <td>YoungCloud</td>
-  <td>9</td>
-</tr>
-<tr>
-  <td>Sephiroth</td>
-  <td>10</td>
-</tr>
-<tr>
-  <td>Empty</td>
-  <td>255</td>
-</tr>
+<tr>  <td>Name</td>  <td>Value</td></tr>
+<tr>  <td>Cloud</td>  <td>0</td> </tr>
+<tr>  <td>Barret</td>  <td>1</td> </tr>
+<tr>  <td>Tifa</td>  <td>2</td> </tr>
+<tr>  <td>Aerith</td> <td>3</td> </tr>
+<tr>  <td>Red</td> <td>4</td> </tr>
+<tr>  <td>Yuffie</td>  <td>5</td> </tr>
+<tr>  <td>CaitSith</td>  <td>6</td> </tr>
+<tr>  <td>Vincent</td>  <td>7</td> </tr>
+<tr>  <td>Cid</td>  <td>8</td> </tr>
+<tr>  <td>YoungCloud</td>  <td>9</td> </tr>
+<tr>  <td>Sephiroth</td>  <td>10</td></tr>
+<tr>  <td>Empty</td>  <td>255</td></tr>
 </table>
 
 ####enum FF7CharStatus
 
 Characters Status To Internal ID Value.
 <table>
-<tr>
-  <td>Name</td>
-  <td>Value</td>
-</tr>
-<tr>
-  <td>Sadness</td>
-  <td>16</td>
-</tr>
-<tr>
-  <td>Fury</td>
-  <td>32</td>
-</tr>
-<tr>
-  <td>BackRow</td>
-  <td>254</td>
-</tr>
-<tr>
-  <td>FrontRow</td>
-  <td>255</td>
-</tr>
+<tr>  <td>Name</td>  <td>Value</td></tr>
+<tr>  <td>Sadness</td>  <td>16</td></tr>
+<tr>  <td>Fury</td>  <td>32</td></tr>
+<tr>  <td>BackRow</td>  <td>254</td></tr>
+<tr>  <td>FrontRow</td>  <td>255</td></tr>
 </table>
 
 #### enum CharSpecial
 Char Equptment Empty To Internal ID Value.
 <table>
-<tr>
-  <td>Name</td>
-  <td>Value</td>
-</tr>
-<tr>
-  <td>EmptyArmor</td>
-  <td>255</td>
-</tr>
-<tr>
-  <td>EmptyAccessory</td>
-  <td>255</td>
-</tr>
+<tr>  <td>Name</td>  <td>Value</td></tr>
+<tr>  <td>EmptyArmor</td>  <td>255</td></tr>
+<tr>  <td>EmptyAccessory</td>  <td>255</td></tr>
 </table>
 
 ####Character
@@ -149,7 +86,8 @@ Stock Data for All 11 Characters in the game.
 Return id of Character[_who_]
 
 ####int statGain (int _who_,int _stat_,int _stat_amout_,int _current_lvl_, int _next_lvl_)
-Return stat points gained  for _who_ depending on the _stat_ , the current _stat_amount_ their _current_lvl and the level they are becoming (_next_lvl). 
+Return stat points gained  for _who_ depending on the _stat_ , the current _stat_amount_ their _current_lvl_ and the level they are becoming (_next_lvl_). 
+_stat_: 0 str, 1 vit, 2 mag, 3 spi, 4 dex, 5 luck,6 hp,7mp
 
 ####int numberOfWeapons (int _who_)
 Returns number of Weapons _who_ has in game.
