@@ -1,5 +1,6 @@
 **Use:** Data class providing all kinds of info about characters in FF7<br>
-**Required Files from FF7tk:** characters.qrc (icons).
+**Required Files from FF7tk:** /icons/characters.qrc<br>
+**Image(s) Location:**  /icons/characters/<br>
 
 Public Types:
 
