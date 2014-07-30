@@ -35,6 +35,44 @@ Public Methods:
 * qint8 [statMAG](#qint8-statmag-int-id) (int _id_)
 * qint8 [statSPI](#qint8-statspi-int-id) (int _id_)
 * qint8 [materiaGrowthRate](#qint8-materiagrowthrate-int-id) (int _id_)
+* qint8 [elementRestoration](#qint8-elementrestoration-int-id) (int _id_)
+* qint8 [elementFire](#qint8-elementfire-int-id) (int _id_)
+* qint8 [elementCold](#qint8-elementcold-int-id) (int _id_)
+* qint8 [elementLightning](#qint8-elementlightning-int-id) (int _id_)
+* qint8 [elementEarth](#qint8-elementearth-int-id) (int _id_)
+* qint8 [elementWind](#qint8-elementwind-int-id) (int _id_)
+* qint8 [elementWater](#qint8-elementwater-int-id) (int _id_)
+* qint8 [elementGravity](#qint8-elementgravity-int-id) (int _id_)
+* qint8 [elementHoly](#qint8-elementholy-int-id) (int _id_)
+* qint8 [elementPoison](#qint8-elementpoison-int-id) (int _id_)
+* qint8 [elementCut](#qint8-elementcut-int-id) (int _id_)
+* qint8 [elementShoot](#qint8-elementshoot-int-id) (int _id_)
+* qint8 [elementPunch](#qint8-elementpunch-int-id) (int _id_)
+* qint8 [elementHit](#qint8-elementhit-int-id) (int _id_)
+* qint8 [statusDeath](#qint8-statusdeath-int-id) (int _id_)
+* qint8 [statusSlowNumb](#qint8-statusslownumb-int-id) (int _id_)
+* qint8 [statusDeathSentence](#qint8-statusdeathsentence-int-id) (int _id_)
+* qint8 [statusParalysis](#qint8-statusparalysis-int-id) (int _id_)
+* qint8 [statusPetrify](#qint8-statuspetrify-int-id) (int _id_)
+* qint8 [statusSilence](#qint8-statussilence-int-id) (int _id_)
+* qint8 [statusSleep](#qint8-statussleep-int-id) (int _id_)
+* qint8 [statusConfusion](#qint8-statusconfusion-int-id) (int _id_)
+* qint8 [statusBerserk](#qint8-statusberserk-int-id) (int _id_)
+* qint8 [statusFrog](#qint8-statusfrog-int-id) (int _id_)
+* qint8 [statusMini](#qint8-statusmini-int-id) (int _id_)
+* qint8 [statusPoison](#qint8-statuspoison-int-id) (int _id__)
+* qint8 [statusFury](#qint8-statusfury-int-id) (int _id_)
+* qint8 [statusSadness](#qint8-statussadness-int-id) (int _id_)
+* qint8 [statusDarkness](#qint8-statusdarkness-int-id) (int _id_)
+* qint8 [statusHaste](#qint8-statushaste-int-id) (int _id_)
+* qint8 [statusSlow](#qint8-statusslow-int-id) (int _id_)
+* qint8 [statusStop](#qint8-statusstop-int-id) (int _id_)
+* qint8 [statusBarrier](#qint8-statusbarrier-int-id) (int _id_)
+* qint8 [statusMagicBarrier](#qint8-statusmagicbarrier-int-id) (int _id_)
+* qint8 [statusReflect](#qint8-statusreflect-int-id) (int _id_)
+* qint8 [statusShield](#qint8-statusshield-int-id) (int _id_)
+* qint8 [statusRegen](#qint8-statusregen-int-id) (int _id_)
+* qint8 [statusResist](#qint8-statusresist-int-id) (int _id_)
 
 
 
@@ -458,7 +496,119 @@ Return stat changes to spirt caused by item _id_
 ####qint8 materiaGrowthRate (int _id_)
 Return Growth Rate of Materia if item _id_
 
+####qint8 elementRestoration (int _id_)
+Return element effect of restoration for item _id_
 
+####qint8 elementFire (int _id_)
+Return element effect of fire for item _id_
+
+####qint8 elementCold (int _id_)
+Return element effect of cold for item _id_
+
+####qint8 elementLightning (int _id_)
+Return element effect of lightning for item _id_
+
+####qint8 elementEarth (int _id_)
+Return element effect of earth for item _id_
+
+####qint8 elementWind (int _id_)
+Return element effect of wind for item _id_
+
+####qint8 elementWater (int _id_)
+Return element effect of water for item _id_
+
+####qint8 elementGravity (int _id_)
+Return element effect of gravity for item _id_
+
+####qint8 elementHoly (int _id_)
+Return element effect of holy for item _id_
+
+####qint8 elementPoison (int _id_)
+Return element effect of poison for item _id_
+
+####qint8 elementCut (int _id_)
+Return element effect of cut for item _id_
+
+####qint8 elementShoot (int _id_)
+Return element effect of shoot for item _id_
+
+####qint8 elementPunch (int _id_)
+Return element effect of punch for item _id_
+
+####qint8 elementHit (int _id_)
+Return element effect of hit for item _id_
+
+####qint8 statusDeath (int _id_)
+Return status effect of Death for item _id_
+
+####qint8 statusSlowNumb (int _id_)
+Return status effect of SlowNumb for item _id_
+
+####qint8 statusDeathSentence (int _id_)
+Return status effect of DeathSentence for item _id_
+
+####qint8 statusParalysis (int _id_)
+Return status effect of Paralysis for item _id_
+
+####qint8 statusPetrify (int _id_)
+Return status effect of Petrify for item _id_
+
+####qint8 statusSilence (int _id_)
+Return status effect of Silence for item _id_
+
+####qint8 statusSleep (int _id_)
+Return status effect of Sleep for item _id_
+
+####qint8 statusConfusion (int _id_)
+Return status effect of Confusion for item _id_
+
+####qint8 statusBerserk (int _id_)
+Return status effect of Berserk for item _id_
+
+####qint8 statusFrog (int _id_)
+Return status effect of Frog for item _id_
+
+####qint8 statusMini (int _id_)
+Return status effect of Mini for item _id_
+
+####qint8 statusPoison (int _id__)
+Return status effect of Poison for item _id_
+
+####qint8 statusFury (int _id_)
+Return status effect of Fury for item _id_
+
+####qint8 statusSadness (int _id_)
+Return status effect of Sadness for item _id_
+
+####qint8 statusDarkness (int _id_)
+Return status effect of Darkness for item _id_
+
+####qint8 statusHaste (int _id_)
+Return status effect of Haste for item _id_
+
+####qint8 statusSlow (int _id_)
+Return status effect of Slow for item _id_
+
+####qint8 statusStop (int _id_)
+Return status effect of Stop for item _id_
+
+####qint8 statusBarrier (int _id_)
+Return status effect of Barrier for item _id_
+
+####qint8 statusMagicBarrier (int _id_)
+Return status effect of Magic Barrier for item _id_
+
+####qint8 statusReflect (int _id_)
+Return status effect of Reflect for item _id_
+
+####qint8 statusShield (int _id_)
+Return status effect of Shiled for item _id_
+
+####qint8 statusRegen (int _id_)
+Return status effect of Regen for item _id_
+
+####qint8 statusResist (int _id_)
+Return status effect of Resist for item _id_
 
 
 
