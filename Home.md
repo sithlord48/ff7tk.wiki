@@ -10,3 +10,23 @@ Welcome to the FF7tk wiki!
 * [[FF7Text]]
 * [[SaveIcon]]
 
+
+####Widgets
+* [[AchievementEditor]]
+* [[CharEditor]]
+* [[ChocoboEditor]]
+* [[ChocoboLabel]]
+* [[ChocoboManager]]
+* [[DialogPreview]]
+* [[DoubleCheckBox]]
+* [[ItemList]]
+* [[ItemPreview]]
+* [[ItemSelector]]
+* [[LocationViewer]]
+* [[MateriaEditor]]
+* [[MenuListWidget]]
+* [[MetadataCreator]]
+* [[OptionsWidget]]
+* [[PhsListWidget]]
+* [[SlotPreview]]
+* [[SlotSelect]]
