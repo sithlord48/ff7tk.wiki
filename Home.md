@@ -1,5 +1,6 @@
 Welcome to the FF7tk wiki! 
-please see the documentation <http://www.blackchocobo.com/ff7tk/index.html>
+the Documentation has yet to be completely written 
+please see the current documentation <http://www.blackchocobo.com/ff7tk/index.html>. Documentation will be merged into the wiki when finished. 
 ####Data Classes
 * [[FF7Achievements]]
 * [[FF7Char]]
